@@ -1,0 +1,27 @@
+{
+  "questions": [
+    {
+      "type": "choice",
+      "name": "categoria",
+      "instructions": "This email was already determined NOT to be a glosa. Choose its category by its primary business purpose. The mailbox belongs to COLCAN, a clinical laboratory in Colombia. Judge the actual request in the most recent or forwarded business message; a short reply such as 'Realizado' takes the purpose of its thread. Ignore signatures, confidentiality notices, legal disclaimers and automatic footers.",
+      "choices": [
+        {
+          "value": "Devolución",
+          "description": "A payer or client returns or rejects invoices without paying or processing them (devolución or rechazo de facturas, physical or electronic), usually for missing supports, radication problems, invalid electronic invoice or documentary inconsistencies, without objecting to specific values; includes internal follow-up and responses to that return and requests for a credit note (nota crédito) to close a returned invoice."
+        },
+        {
+          "value": "Solicitud interna de facturación",
+          "description": "A COLCAN branch or area (sede, preanalítico, facturación, ejecutivo comercial) asks the billing or glosas team to fix an admission or invoice: release (liberación) or cancellation (anulación) of an admission (ingreso), code or exam already invoiced, payroll discount, exam confirmation or creation, credit note for an internal error (double admission, wrong plan or rate), pre-invoice (prefactura) observations, or a private patient's claim for a credit note or refund."
+        },
+        {
+          "value": "Radicación y pagos",
+          "description": "A payer informs about invoice radication or payment without objecting to or returning invoices: confirmation of an approved radication, notification of radicated invoices (notificación de radicados, número único de radicación), reminders about portfolio days (días de cartera) or the radication and payment cycle, and payment notices such as legalization of direct payment (giro directo UPC)."
+        },
+        {
+          "value": "Comunicado informativo",
+          "description": "Informative communications with no invoice or admission management: payer newsletters and advertising, webinars and meeting invitations, corporate events and announcements (talento humano, calidad de vida, reinducción), and automatic digests or system notifications."
+        }
+      ]
+    }
+  ]
+}
